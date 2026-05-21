@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Смена изображений при клике</title>
+    <script> 
+        var bigsize="300"; //размер большой картинки
+        var smallsize="150"; //размер маленькой картинки
+        //функция смены размера изображения
+        function changesizeimage(im){
+            if (im.height==bigsize)
+            im.height=smallsize;
+        else im.height=bigsize;
+        }
+    </script>
+</head>
+<body>
+    <table align="center">
+        <tr>
+            <td align="center">
+                <img src="1.png" height="150" onclick="changesizeimage(this)">
+                <br>
+                <b> Изображение 1 </b>
+            </td>
+            <td align="center">
+                <img src="2.jpg" height="150" onclick="changesizeimage(this)">
+                <br>
+                <b> Изображение 2 </b>
+            </td>
+        </tr>
+    </table>
+</body>
+</html>

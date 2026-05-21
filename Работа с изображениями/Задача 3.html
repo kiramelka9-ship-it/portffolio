@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Смена изображения</title>
+</head>
+<body>
+    <script>
+        //Переменная а хранит номер первого изображения, её номер 0
+        var a=0;
+        //Создаем функцию для смены изображения
+        function changeimage(){
+            //Если номер изображения равен 0, то загружаем первую картинку
+            if(a==0) {
+                document.img.src='1.png';
+                //пересохраняем а на второе изображение под номером 1
+                a=1;
+            }
+            //если номер изображения равен 1 загружаем вторую картинку
+            else{
+                document.img.src='2.jpg';
+                //пересохраняем а на первое изображение под номером 0
+                a=0;
+            }
+        }
+    </script>
+    <!-- Кнопка сменить изображение -->
+    <button onclick="changeimage()"> Сменить изображение</button>
+<br>
+<!-- загружено первое изображение по умолчанию -->
+<img name="img" src="1.png">    
+</body>
+</html>

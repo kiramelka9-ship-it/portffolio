@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Навигатор</title>
+</head>
+<body>
+    <script>
+        //Создание элемента таблица
+        var newElem=document.createElement("table");
+        //ширина таблицы 50% от ширины окна браузера
+        newElem.setAttribute('width','50%');
+        //ширина рамки 1 px
+        newElem.border='1';
+        //ширина первой строки, нумерация с о
+        var newRow1=newElem.insertRow(0);
+         //ширина первой ячейки в первой строки, нумерация с о
+        var newCell1=newRow1.insertCell(0);
+        //ширина ячейки 200px
+        newCell1.width="200";
+        //добавление текста в первую ячейку первой строки
+        newCell1.innerHTML='строка 1 ячейка 1';
+        //создание второй ячейки в первой строке
+        var newCell2=newRow1.insertCell(1);
+        //ширина ячейки 200px
+        newCell2.width="200";
+        //добавление текста во вторую ячейку первой строки
+        newCell2.innerHTML="строка 1 ячейка 2";
+        //создание второй строки
+        var newRow2=newElem.insertRow(1);
+        //создание первой ячейке во второй строке
+        var newCell3=newRow2.insertCell(0);
+        //задание атрибута для объединения двух ячеек по горизонтали
+        newCell3.setAttribute('colSpan','2');
+        //выравнивание содержимого ячейки по центру
+        newCell3.align='center';
+        //добавление текста в ячейку
+        newCell3.innerHTML="строка 2 ячейка 1";
+        // добавление таблицы в иерархическую строку документа
+        document.body.appendChild(newElem);
+    </script>
+</body>
+</html>

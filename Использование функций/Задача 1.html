@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+    Куб числа <b id='ch1'> <!-- Выводится число заданное пользователем --> </b>
+    Равен <b id='ch2'> <!-- Выводится куб числа который посчитала функция --> </b>
+    <script>
+        //описываем перемменную
+        var z=prompt('Введите первое число','')
+        //получаем айди тега <b> и выводим число заданное пользователем в тег <b> с индефикатором "ch1"
+        document.getElementById('ch1').innerHTML=z;
+        //описываем функцию
+        function cube(a) {
+            return(a*a*a)
+        }
+        //получаем айди тега <b> и выводим в тег <b> с индефикатором "ch2" куб числа который посчитала функция 
+document.getElementById('ch2').innerHTML=cube(z);
+     </script>
+</body>
+</html>

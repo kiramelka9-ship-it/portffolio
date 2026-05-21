@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Повторение с помощью функции setTimeout</title>
+    <script>
+        //переменная k отвечает за номер изображения, присвоена 1
+        var k=1;
+        //функия остановки смены изображения
+        function ref(){
+            k=6;
+        }
+        //функция для выбора изображения
+        function succpict(){
+            var d=document;
+            if (k<=5){
+                if(k==1){ d.mypict.src ="1.png"; k++}
+                else if (k==2){d.mypict.src="2.jpg"; k++;}
+                else if (k==3){d.mypict.src="3.jpg"; k++;}
+                else if (k==4){d.mypict.src="4.jpg"; k++;}
+                else if (k==5){d.mypict.src="5.jpg"; k=1;}
+                //смена изображений через 2 секунды
+                setTimeout("succpict()", 2000);
+            }
+        }
+    </script>
+</head>
+<!-- При загрузки веб-страницы запускается функция выбора изображений -->
+<body onload="succpict()">
+    <p> Просмотр рисунков </p>
+    <img src="1.png" name="mypict" width="100"> 
+    <form>
+        <!-- Кнопка остановки смены изображений -->
+        <input type="reset" value="Остановить" onclick="ref();">
+        <!-- Кнопка начать показ изображений занова -->
+        <input type="button" value="Начать снова" onclick="k=1; succpict();">
+    </form>
+    
+</body>
+</html>

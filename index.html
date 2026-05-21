@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8" />
+<title>Портфолио работ</title>
+<style type="text/css">
+ul.menu{
+list-style:none; /* Убираем маркер списка */
+/* background:#F9E3C3;  Задаём цвет фона меню или списка */
+width:8em; /* Ширина блока */
+padding:0 0 0 0; /* Отступы внутри блока */
+font-size: 14pt;
+}
+li.submenu{
+width:90%; /* Ширина пункта */
+margin:0.3em 1em 0.3em 0; /* задаём значение полей вокруг пункта */
+padding:0.5em; /* Задаём отступы внутри пункта */
+background:#CCFFFF; /* Цвет фона */
+}
+h3.mainmenu{
+width:90%; /* Ширина пункта */
+margin:0.3em 1em 0.3em 0; /* задаём значение полей вокруг пункта */
+padding:0.5em; /* Задаём отступы внутри пункта */
+background:#CCFFFF; /* Цвет фона */
+}
+li a{
+text-decoration:none; /* Убираем нижнее подчеркивание у ссылок */
+color:#000000; /* Цвет текста ссылки */
+}
+/*стиль элемента списка и ссылки при наведении на него курсора мыши*/
+li:hover,li:hover a {
+background:#006666; /* Фон пункта меню при выделении */
+color:#ffffff; /* Цвет ссылки */
+cursor:pointer; /* Устанавливаем вид курсора при выделении пункта меню */
+}
+</style>
+</head>
+<body background="задний фон2.png" style="background-size: 100%;">
+<!--Создаём таблицу контейнер, которой задаём следующее
+оформление:
+border="1" - рамка вокруг контейнера. Увеличив число, можно увеличить толщину рамки.
+align="center" - размещаем контейнер по центру экрана.
+rules="rows" - убираем двойную рамку.
+style="width:60%;" - добавляем стилевое свойства, делающее контейнер и весь сайт "резиновым".
+Сделать полноценный адаптивный дизайн, этим способом невозможно.-->
+<table border="1" align="center" rules="rows" style="width:60%;">
+<!--Создаём строку-->
+<tr>
+<!--Создаём ячейку строки-->
+<td>
+<!--ШАПКА САЙТА-->
+
+<!--В ячейке строки создаём ещё одну таблицу для шапки сайта.
+Оформление:
+border="0" - рамка толщиной в 0 px
+background="URL" - картинка в шапке сайта, если требуется.
+Адрес картинки вы должны вставить свой.
+bgcolor="#7FFFD4" - фоновый цвет в шапке, если нет картинки.
+cellpadding="10" - отступ содержимого от рамки не менее 10px.
+style="width:100%; border-radius:5px;" - добавляем "резиновость"
+и закругляем уголки рамки-->
+<table border="0" background="URL" cellpadding="10" bgcolor="#8A2BE2" style="width:100%; border-radius:5px;">
+<!--Создаём строку таблицы-->
+<tr>
+<!--Создаём ячейку таблицы с логотипом-->
+<td> <img src='logo_png.png' width='150' height='100'> </td>
+<th>
+<!--Содержание ячейки Заголовок сайта-->
+<h1 style='margin-bottom: -25px; color:rgb(255, 255, 255);'>Портфолио практических работ <br> Радовой Кристины Владимировны</h1>
+<h4 style='color:rgb(255, 255, 255);'>представлены работы с использованием основ языка веб-программирования JavaScript</h4>
+<h5  align='right' style='margin-bottom: -25px; color: white;'>Текущая дата:
+     <script>
+     var d = new Date();
+     var day=new Array("Воскресенье","Понедельник","Вторник","Среда","Четверг","Пятница","Суббота");
+     var month=new Array("января","февраля","марта","апреля","мая","июня","июля","августа",
+     "сентября","октября","ноября","декабря");
+     document.write(day[d.getDay()]+" " +d.getDate()+ " " + month[d.getMonth()]+ " " + d.getFullYear() +'г.');
+     </script>
+     </h5>
+<h5  align='right' style='color: white;'>Текущее время: <time id="currentTime"></time>
+     <script>
+       var timeElement = document.getElementById('currentTime');
+       setInterval
+       (function () {
+         var currentTime = new Date();
+         timeElement.textContent = currentTime.toLocaleTimeString();
+       }, 1000);
+     </script></h5>
+
+<!--Закрываем таблицу ШАПКА САЙТА-->
+</th>
+</tr>
+</table>
+
+<!--ОСНОВНОЙ КОНТЕНТ-->
+
+<!--В этой же ячейке контейнера создаём ещё одну таблицу
+для основного контента.
+Оформление как и в предыдущей таблице-->
+
+<table border="1" bgcolor="#e6e6fa" cellpadding="10" style="width:100%; border-radius:5px;">
+<!--Создаём строку-->
+<tr>
+<!--Меню-->
+<!--Создаём ячейку меню-->
+<td bgcolor="#e6e6fa" valign='top'>
+<h3 class='mainmenu'>Меню сайта</h3>
+<nav>
+          <ul class='menu'>
+				
+               <li class='submenu'><a href="#">Главная</a></li>
+               <li class='submenu'><a href="./Галерея/Галерея1.html">Фотогалерея</a></li>
+               <li class='submenu'><a href="Итоговый тест1.html">Итоговый тест</a></li>
+          </ul>
+</nav>
+
+</td>
+<!--Создаём ячейку основного содержания
+Оформление:
+style="width:80%" - основной контент занимает 80% всей площади, 
+оставшиеся 20% для меню-->
+<td  style="width:80%">
+<h2 align='center'>Список практических работ:</h2>
+<ol>
+     <details>
+          <summary>Практическая работа №1 «Разработка веб-страниц с использованием простейших операторов».</summary>
+<li type="circle"><a href="./Оператор ввода и вывода/document.write.html" target="_blank">Задание 1</a> <li type="circle"><a href="./Оператор ввода и вывода/alert.html" target="_blank">Задание 2</a>
+</details>
+
+
+<details>
+<summary>Практическая работа №2 «Использование условных операторов и оператора выбора».</summary> 
+<li type="circle"><a href="./Условный оператор/Пример1.HTML" target="_blank">  Задание 1 </a>
+<li type="circle"><a href="./Условный оператор/Пример2.HTML" target="_blank">  Задание 2 </a>
+<li type="circle"><a href="./Условный оператор/Пример3.HTML" target="_blank">  Задание 3 </a>
+</details>
+
+<details>
+          <summary>Практическая работа №3 «Использование операторов цикла при составлении сценариев».</summary> 
+          <li type="circle"><a href="./Использование операторов цикла при сост. сценариев/Задача 1.Html" target="_blank">  Задание 1 
+          <li type="circle"><a href="./Использование операторов цикла при сост. сценариев/Задача 2 .Html" target="_blank">  Задание 2 </a>
+          <li type="circle"><a href="./Использование операторов цикла при сост. сценариев/Задача 3.Html" target="_blank">  Задание 3 </a>
+</details>
+
+
+<details>
+          <summary>Практическая работа №4 «Использование функций при составлении сценариев».</summary> 
+          <li type="circle"><a href="./Использование функций/Задача 1.html" target="_blank">  Задание 1 </a>
+          <li type="circle"><a href="./Использование функций/Задача 2.html" target="_blank">  Задание 2 </a>
+          <li type="circle"><a href="./Использование функций/задача 3 .html" target="_blank">  Задание 3 </a>
+</details>
+
+
+<details>
+          <summary>Практическая работа №5 «Работа со строками в языке JavaScript».</summary> 
+          <li type="circle"><a href="./Работа со строками/Задача 1.html" target="_blank">  Задание 1 </a>
+</details>
+
+
+<details>
+          <summary>Практическая работа №6 «Разработка сценариев с использованием массивов».</summary> 
+          <li type="circle"><a href="./Разработка сценариев с использованием массивов.html" target="_blank">  Задание 1 </a>
+</details>
+
+<details>
+          <summary>Практическая работа №7 «Использование пользовательских объектов».</summary> 
+          <li type="circle"><a href="./Пользовательские объекты/Задача 1.html" target="_blank">  Задание 1 </a>
+          <li type="circle"><a href="./Пользовательские объекты/Задача 2.html" target="_blank">  Задание 2 </a>
+</details>
+
+<details>
+          <summary>Практическая работа №8 «Работа с объектами браузера и документа».</summary> 
+          <li type="circle"><a href="./Работа с объектами браузера и документа/1 задача.html" target="_blank">  Задание 1 </a>
+          <li type="circle"><a href="./Работа с объектами браузера и документа/2 задача.html" target="_blank">  Задание 2 </a>
+          <li type="circle"><a href="./Работа с объектами браузера и документа/3 задача.html" target="_blank">  Задание 3 </a>
+          <li type="circle"><a href="./Работа с объектами браузера и документа/4 задача.html" target="_blank">  Задание 4 </a>
+</details>
+
+<details>
+          <summary>Практическая работа №9 «Работа с изображениями. Создание таблиц».</summary> 
+          <li type="circle"><a href="./Работа с изображениями/Задача 1.html" target="_blank">  Задание 1 </a>
+          <li type="circle"><a href="./Работа с изображениями/Задача 2.html" target="_blank">  Задание 2 </a>
+          <li type="circle"><a href="./Работа с изображениями/Задача 3.html" target="_blank">  Задание 3 </a>
+          <li type="circle"><a href="./Работа с изображениями/Задача 4.html" target="_blank">  Задание 4 </a>
+          <li type="circle"><a href="./Работа с изображениями/Задача 5.html" target="_blank">  Задание 5 </a>
+          <li type="circle"><a href="./Работа с изображениями/Задача 6.html" target="_blank">  Задание 6 </a></li>
+          <b>Создание таблиц:</b>
+          <li type="circle"><a href="./Работа с таблицами/1 задача.html" target="_blank">  Задание 1 </a>
+          <li type="circle"><a href="./Работа с таблицами/2 задача.html" target="_blank">  Задание 2 </a>
+          <li type="circle"><a href="./Работа с таблицами/3 задача.html" target="_blank">  Задание 3 </a>
+</details>
+
+<details>
+          <summary>Практическая работа №10 «Разработка скриптов с использованием обработчиков событий».</summary> 
+          <li type="circle"><a href="./Обработчики событий/Задание 1.Html" target="_blank">  Задание 1 </a>
+          <li type="circle"><a href="./Обработчики событий/Задание 2.Html" target="_blank">  Задание 2 </a>
+          <li type="circle"><a href="./Обработчики событий/Задание 3.Html" target="_blank">  Задание 3 </a>
+          <li type="circle"><a href="./Обработчики событий/Задание 4.Html" target="_blank">  Задание 4 </a>
+          <li type="circle"><a href="./Обработчики событий/Задача 1.Html" target="_blank">  Задание 5 </a>
+          <li type="circle"><a href="./Обработчики событий/Задача 2.Html" target="_blank">  Задание 6 </a>
+          <li type="circle"><a href="./Обработчики событий/Задача 3.Html" target="_blank">  Задание 7 </a>
+          <li type="circle"><a href="./Обработчики событий/Задача 4.Html" target="_blank">  Задание 8 </a>
+</details>
+
+</ol>
+<!--Закрываем ячейку, строку, таблицу-->
+</td>
+</tr>
+</table>
+
+<!--ПОДВАЛ-->
+
+<!--Создаём таблицу подвала-->
+<table
+border="1"
+bgcolor="#8A2BE2"
+height="100"
+cellpadding="10"
+style="width:100%; border-radius:5px;">
+<!--Создаём строку.-->
+<tr>
+<!--Создаём столбец-->
+<th>
+<h6>	&#169; Радова Кристина, 2024 <br>
+студентка 3 курса специальности 44.02.06. Профессиональное обучение (по отраслям) - по отрасли информатика и вычислительная техника
+</h6>
+<!--Закрываем таблицу подвала. При желании в подвале можно сделать несколько строк и столбцов-->
+</th>
+</tr>
+</table>
+<!--Закрываем таблицу контейнера-->
+</td>
+</tr>
+</table>
+
+<!-- пишем скрипт -->
+<script>
+
+</script>
+
+</body>
+</html>

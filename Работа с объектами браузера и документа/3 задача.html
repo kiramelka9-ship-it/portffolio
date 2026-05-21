@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Листинг 7.5</title>
+</head>
+<body>
+    <h1>История</h1>
+    <button onclick="goBack()">Вернуться назад</button>
+    <button onclick="goForward()">Перейти вперед</button>
+    <button onclick="goGo()">Перейти на заднюю страницу</button>
+    <button onclick="myWindowOpen()">Открыть окно</button>
+    <script>
+        document.write('<br>'+"Количество страниц,просмотренных в текущем окне,равно "+history.length);
+        function goBack(){
+            history.back();
+        }
+        function goForward(){
+            history.forward();
+        }
+        function goGo(n){
+            var n=prompt('На какую страницу перейти?','');
+            history.go(n);
+        }
+        var myWindow;
+        function myWindowOpen(){
+            myWindow=window.open("http://yandex.ru","_self","top=250 left=250 width=250, height=250");
+        }
+
+
+    </script>
+</body>
+</html>

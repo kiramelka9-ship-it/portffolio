@@ -1,0 +1,26 @@
+     <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Задача 1</title>
+</head>
+<body>
+   <h1> Работа с окнами </h1> <hr>
+   <script>
+    //создать переменную, в которой будем хранить ссылку на объект window открытого окна
+    var myWindow;
+    function myWindowOpen (){
+        myWindow = window.open("http://yandex.ru", "myWindow", "top=250 left=250 width=250, height=250");
+    }
+    function myWindowClose () {
+        if (myWindow){ //если myWindow открыто
+            myWindow.close(); // то myWindow закрыть
+            myWindow=null; //иначе myWindow присвоить значение неизвестно 
+        }
+    }
+   </script>
+   <button onclick="myWindowOpen ()"> Открыть окно</button>
+   <button onclick="myWindowClose ()"> Закрыть окно</button>
+</body>
+</html>
